@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Todo App</title>
+  <link rel="stylesheet" href="styles.css" >
+</head>
+<body>
+    <main class="content">   
+        
+        <h1>📝My Todo App </h1>
+        <p>add your task and check them off when done!</p>
+    
+        <form> 
+            <input type="text" id="task" placeholder="what do you need to do? ">
+            <button class="add" type="submit" >add Task </button>
+
+        </form>
+            <ul >
+                <li class="task-pending">
+                    <div>
+                        <p><strong>Ai Model to train</strong></p>
+                        <p>added:13:54:20</p>
+                    </div>
+                    <div>
+                        <button type="submit">✅done</button>
+                        <button type="submit">🗑️</button>
+                    </div>
+                </li>
+                <li class="task-completed">
+                    <div>
+                        <p><s><strong>Session at arfa</strong></s></p>
+                        <p><s>added:13:54:27</s></p>
+                    </div>
+                    <div>
+                        <button type="submit">↩️undo</button>
+                        <button type="submit">🗑️</button>
+                    </div>
+                </li>
+                
+            </ul>
+            <p>Total:2 |done:1 |Left:1</p>
+            <button type="submit">All Task</button>
+    </main>
+</body>
+</html>
